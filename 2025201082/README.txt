@@ -3,7 +3,7 @@ CS6.302 Lab 2 - SQL Stored Procedures and Cursors
 
 Student: Piyush Kumar Agarwal
 Roll number: 2025201082
-Git Repository: [Your Git Repository Link Here]
+Git Repository: https://github.com/piyukr/Software-System-Development/
 
 
 FILES INCLUDED:
